@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G-Pro Visual | Live Streaming Dumai</title>
+<meta name="claude:search" content="Halaman usaha jasa live streaming dan multimedia acara. Pengunjung melihat contoh tampilan siaran wedding, paket, dan mengisi formulir yang membuka WhatsApp. Panel kaca di atas latar oranye dan hitam.">
+<meta name="description" content="Live streaming multikamera, operator videotron, konferensi video, dan dokumentasi acara di Dumai dan sekitarnya. Booking lewat WhatsApp atau DM Instagram.">
+<meta property="og:title" content="G-Pro Visual | Live Streaming Dumai">
+<meta property="og:description" content="Live streaming, videotron, dan dokumentasi acara di Dumai. Booking lewat DM.">
+<meta property="og:image" content="https://gprovisual.github.io/og.png">
+<meta name="theme-color" content="#101014">
+<link rel="icon" href="ikon.png">
+<link rel="preload" as="image" href="putar/00.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--o:#FF4A1C;--h:#101014;--k:#F3F1EC;--kaca:rgba(22,18,20,.6);--tepi:inset 0 1px 0 rgba(255,255,255,.5),inset 1px 0 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(255,255,255,.14),inset 0 14px 28px -16px rgba(255,255,255,.3)}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:100px}
+body{background:var(--h);color:var(--k);font:17px/1.55 Archivo,system-ui,sans-serif;color-scheme:dark;overflow-x:clip}
+#latar{position:fixed;inset:0;z-index:-1;height:100lvh;background:radial-gradient(60% 55% at 88% 12%,#ff6a35 0,#ff4a1ccc 32%,#ff4a1c00 100%),radial-gradient(55% 60% at 4% 78%,#ff4a1c 0,#e03a10aa 40%,#e03a1000 100%),radial-gradient(45% 40% at 78% 96%,#a82a0c 0,#a82a0c00 100%),#141013}
+section,header,footer{padding:clamp(44px,6vw,84px) max(5vw,18px,calc((100vw - 1180px)/2))}
+h1,h2,h3{font-stretch:122%;font-weight:800;line-height:1.06;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(35px,5.4vw,66px)}h2{font-size:clamp(29px,4vw,46px);margin-bottom:.6em}h3{font-size:21px}
+p{max-width:60ch}ul{padding:0;list-style:none}a{color:inherit}
+.kaca{background:var(--kaca);-webkit-backdrop-filter:blur(7px) saturate(1.5);backdrop-filter:blur(7px) saturate(1.5);border-radius:28px;box-shadow:var(--tepi),0 18px 44px rgba(0,0,0,.28)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border:0;border-radius:99px;background:rgba(255,255,255,.14);box-shadow:var(--tepi);color:var(--k);font:700 17px Archivo,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:rgba(255,255,255,.24)}.btn:active{transform:scale(.97)}
+.terang{background:var(--k);color:var(--h)}.terang:hover{background:#fff}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+nav{position:fixed;z-index:5;top:16px;right:max(5vw,18px,calc((100vw - 1180px)/2));display:flex;gap:2px;padding:6px;border-radius:99px;background:rgba(22,18,20,.38)}
+nav a{display:flex;align-items:center;min-height:46px;padding:0 18px;border-radius:99px;font-weight:650;font-size:16px;text-decoration:none}nav a:hover{background:rgba(255,255,255,.16)}nav .dm{background:var(--k);color:var(--h)}nav .dm:hover{background:#fff}
+header{position:relative;overflow-x:clip;padding-top:20px;min-height:min(100svh,860px);display:flex;flex-direction:column}header>img{width:min(200px,46vw);display:block}
+#krom{position:fixed;z-index:-1;left:0;top:0;width:min(46vw,680px);height:auto;pointer-events:none;will-change:transform}
+section>h2{text-shadow:0 2px 16px rgba(16,12,14,.8),0 0 3px rgba(16,12,14,.5)}
+.isi{margin:auto 0;padding:clamp(26px,4vw,48px);width:min(620px,100%)}
+.isi p{font-size:20px;margin:20px 0 28px;max-width:36ch}.aksi{display:flex;gap:12px;flex-wrap:wrap}
+.tayang{display:grid;grid-template-columns:minmax(0,1fr) 25.4%;gap:14px;padding:14px;align-items:start}
+.tayang img,.tayang video{display:block;width:100%;height:auto;border-radius:18px;background:#c98a1e}.lebar{aspect-ratio:16/9;object-fit:cover}.tegak{aspect-ratio:9/16;object-fit:cover}
+.pilih{grid-column:1/-1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.pilih button{flex:1 0 auto;min-height:48px;padding:0 18px;border:0;border-radius:99px;background:transparent;color:var(--k);font:650 16px Archivo,sans-serif;cursor:pointer}.pilih button:hover{background:rgba(255,255,255,.12)}.pilih button[aria-pressed=true]{background:var(--k);color:var(--h)}
+.ket,.kecil{grid-column:1/-1;max-width:none;padding:12px 14px 6px}.ket{font-size:18px}.kecil{padding:2px 14px 8px;font-size:15px}
+.kerja{display:grid;grid-template-columns:1fr 1fr;gap:16px}.kerja li{padding:28px}.kerja h3{margin-bottom:10px}
+.paket{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.paket article{padding:28px 26px;display:flex;flex-direction:column}
+.paket big{display:block;font-size:44px;font-weight:800;font-stretch:122%;line-height:1;margin:18px 0 20px}.paket big small{font-size:17px;font-weight:600;font-stretch:100%}
+.paket li{padding:10px 0;border-top:1px solid rgba(255,255,255,.2);font-size:16px}.paket .btn{margin-top:auto}.paket ul{margin-bottom:22px}
+.catat{margin-top:16px;padding:22px 26px;max-width:none;font-size:16px}
+.alat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding:32px}.alat h3{margin-bottom:12px;font-size:19px}.alat li{padding:4px 0}
+.tanya{padding:8px 30px}details+details{border-top:1px solid rgba(255,255,255,.2)}
+summary{padding:19px 40px 19px 0;font-weight:700;font-size:18px;cursor:pointer;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:11px;font-size:30px;font-weight:500}details[open] summary::after{content:"\2212"}details p{padding-bottom:22px}
+.pesan{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 56px;padding:clamp(24px,4vw,52px)}.pesan>div p{font-size:19px;max-width:34ch}
+.pesan .atau{margin-top:18px;font-size:17px}.atau a{font-weight:700}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{font-weight:700;font-size:15px}.l{grid-column:1/-1}
+input,select,textarea{display:block;width:100%;margin-top:6px;min-height:52px;padding:12px 16px;border:1px solid rgba(255,255,255,.38);border-radius:16px;background:rgba(10,8,10,.5);color:var(--k);font:500 17px Archivo,sans-serif}option{background:#1c181b}::placeholder{color:#c4beb5}textarea{min-height:96px;resize:vertical}
+footer{padding-block:34px 44px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}footer img{width:180px;display:block}footer a{font-weight:700}
+@media(max-width:820px){nav{top:auto;bottom:max(14px,env(safe-area-inset-bottom));left:14px;right:14px;justify-content:space-between}nav a{padding:0 14px;font-size:15px}
+header{min-height:0}#krom{width:96vw}section{padding-block:14vh}h1{font-size:clamp(27px,8.1vw,44px)}.isi{margin:44vw 0 40px}.isi .btn{flex:1 0 100%}.kerja,.paket,.pesan{grid-template-columns:minmax(0,1fr)}.alat{grid-template-columns:1fr 1fr;padding:26px 22px}.tanya{padding:6px 22px}footer{padding-bottom:110px}html{scroll-padding-top:16px}
+.tayang{padding:10px;gap:10px;border-radius:26px}.tayang img,.tayang video{border-radius:17px}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}.tayang{grid-template-columns:minmax(0,1fr)}.tegak{width:62%!important;margin:auto}.alat h3{font-size:17px}.alat li{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media(prefers-reduced-transparency:reduce){.kaca,nav{background:#1d191c!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
+</style>
+</head>
+<body>
+<div id="latar" aria-hidden="true"></div><canvas id="krom" width="860" height="791" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="lensa"></defs></svg>
+<nav class="kaca" aria-label="Menu"><a href="#porto">Porto</a><a href="#layanan">Layanan</a><a href="#paket">Paket</a><a class="dm">DM</a></nav>
+<header><img src="logo-gelap.svg" alt="G-Pro Visual">
+<div class="isi kaca"><h1>Live streaming acara di Dumai</h1>
+<p>Wedding, acara instansi, sampai konser. Tayang di medsos dan di videotron lokasi.</p>
+<div class="aksi"><a class="btn terang" href="#pesan">Cek tanggal acara</a><a class="btn" href="#porto">Lihat contohnya</a></div></div>
+</header>
+
+<section id="porto"><h2>Wedding Khalilah &amp; Aditya</h2>
+<div class="tayang kaca"><p class="ket">Tampilan siaran wedding dengan songket, pucuk rebung, sunting, dan tanjak. Dibuat dua ukuran, untuk YouTube dan Instagram.</p>
+<div class="pilih" id="pilih" role="group" aria-label="Pilih tampilan"></div><div id="yt"></div><img class="tegak" id="hp" alt="" width="540" height="960"><p class="kecil">Gambar kamera di contoh ini masih latar pengganti.</p></div>
+</section>
+
+<section id="layanan"><h2>Yang kami kerjakan</h2>
+<ul class="kerja">
+<li class="kaca"><h3>Live streaming multikamera</h3><p>Beberapa kamera jadi satu siaran, lengkap dengan nama, judul acara, dan bingkai yang dibuat khusus untuk acaranya.</p></li>
+<li class="kaca"><h3>Operator videotron</h3><p>Video, presentasi, nama pembicara, dan gambar kamera langsung tampil di layar besar, jadi tamu di belakang tetap bisa melihat.</p></li>
+<li class="kaca"><h3>Zoom dan konferensi video</h3><p>Rapat atau seminar daring untuk instansi, perusahaan, dan komunitas. Peserta, berbagi layar, dan suaranya kami yang atur.</p></li>
+<li class="kaca"><h3>Dokumentasi dan editing</h3><p>Acara direkam, lalu dijadikan video ringkasan atau video resmi.</p></li>
+</ul></section>
+
+<section id="paket"><h2>Paket live streaming</h2>
+<div class="paket" id="daftar"></div>
+<p class="catat kaca">Jumlah kamera disesuaikan dengan acaranya. Bisa ditambah: internet, jam lembur, platform tambahan, Zoom dua arah, rekaman penuh acara, video highlight dan foto kegiatan, serta TV preview 43 atau 55 inci kalau tersedia. Harga dikirim lewat DM setelah kebutuhan acaranya jelas.</p>
+</section>
+
+<section><h2>Alat yang dibawa</h2>
+<div class="alat kaca">
+<div><h3>Kamera</h3><ul><li>Sony PXW-Z90 4K</li><li>Sony A7 IV</li><li>Sony A7 III</li><li>Sony A7 II</li></ul></div>
+<div><h3>Siaran</h3><ul><li>vMix dan OBS</li><li>Laptop RTX 4060</li><li>Tampilan mendatar dan tegak</li></ul></div>
+<div><h3>Kamera bergerak</h3><ul><li>Gimbal</li><li>Pengirim video nirkabel</li></ul></div>
+<div><h3>Rapat dan jaringan</h3><ul><li>Logitech Group</li><li>Internet Orbit</li><li>Fiber bila ada di lokasi</li></ul></div>
+</div></section>
+
+<section id="tanya"><h2>Yang sering ditanyakan</h2>
+<div class="tanya kaca"><details open><summary>Bagaimana cara booking dan bayarnya?</summary><p>Tanggal dikunci setelah DP 50% masuk. Sisanya dilunasi paling lambat sehari setelah acara.</p></details>
+<details><summary>Internetnya dari siapa?</summary><p>Dari pihak acara, dengan kecepatan unggah minimal 20 Mbps untuk tiap platform. Kalau tidak ada atau kurang, bisa pakai tambahan internet dari kami. Paket Premium sudah termasuk internet.</p></details>
+<details><summary>Ada biaya transportasi?</summary><p>Di Dumai tidak ada. Di luar Dumai, transportasi dan penginapan dihitung terpisah.</p></details>
+<details><summary>Apa yang perlu disiapkan di lokasi?</summary><p>Meja atau tenda di dekat sound system, dan akses listrik.</p></details>
+<details><summary>Kalau acaranya batal?</summary><p>Kalau dibatalkan dari pihak acara, setengah dari DP dikembalikan.</p></details>
+</div></section>
+
+<section id="pesan"><div class="pesan kaca"><div><h2>Ceritakan acaranya</h2><p>Isi yang sudah pasti saja. WhatsApp terbuka dengan pesan yang sudah terisi, tinggal tekan kirim.</p><p class="atau">Lebih suka Instagram? <a class="dm">Tanya lewat DM</a></p></div>
+<form id="f">
+<label>Nama<input id="n" required autocomplete="name"></label>
+<label>Jenis acara<select id="j"><option>Wedding</option><option>Acara instansi</option><option>Acara perusahaan</option><option>Konser atau festival</option><option>Lainnya</option></select></label>
+<label>Tanggal acara<input id="t" type="date"></label>
+<label>Lokasi<input id="l" placeholder="Gedung atau alamat"></label>
+<label class="l">Kebutuhan<select id="k"><option>Live streaming, belum tahu paketnya</option><option>Paket Half Day</option><option>Paket Full Day</option><option>Paket Premium</option><option>Operator videotron</option><option>Zoom atau konferensi video</option><option>Dokumentasi dan editing</option></select></label>
+<label class="l">Catatan<textarea id="c" placeholder="Jam acara, mau tayang di mana"></textarea></label>
+<button class="btn terang l">Kirim lewat WhatsApp</button>
+</form></div></section>
+
+<footer><img src="logo-gelap.svg" alt="G-Pro Visual"><p>Dumai dan sekitarnya</p><a class="dm" target="_blank" rel="noopener" id="ig"></a></footer>
+
+<script>
+{
+const IG='gpro.visual'; // username Instagram G-Pro tanpa @
+const $=i=>document.getElementById(i);
+const WA='6281318787194'; // nomor WhatsApp, awali 62
+const DM='https://ig.me/m/'+IG;
+document.querySelectorAll('.dm').forEach(a=>{a.href=DM;a.target='_blank';a.rel='noopener'});
+$('ig').textContent='@'+IG;
+
+const P=[['pembuka','Pembuka'],['tunggu','Layar tunggu'],['acara','Saat acara'],['dua','Dua kamera'],['jeda','Jeda']];
+$('pilih').innerHTML=P.map((p,i)=>`<button type="button" data-i="${i}">${p[1]}</button>`).join('');
+const diam=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const buka=i=>{const [f,n]=P[i];$('yt').innerHTML=i||diam?`<img class="lebar" src="porto/${f}.jpg" alt="${n}, versi YouTube">`:'<video class="lebar" src="porto/pembuka.mp4" poster="porto/pembuka.jpg" autoplay muted loop playsinline aria-label="Pembuka, versi YouTube"></video>';
+$('hp').src=`porto/${f}-hp.jpg`;$('hp').alt=n+', versi Instagram';document.querySelectorAll('#pilih button').forEach((b,j)=>b.setAttribute('aria-pressed',i==j))};
+$('pilih').onclick=e=>{const b=e.target.closest('button');if(b){buka(+b.dataset.i);b.parentNode.scrollTo({left:b.offsetLeft-b.parentNode.offsetLeft-60,behavior:'smooth'})}};
+buka(0);
+
+// Logo chrome berputar dan menggelinding mengikuti scroll: 60 gambar, satu putaran penuh
+const N=60,G=[],kv=$('krom'),cx=kv.getContext('2d');let kini=-1,posisi=0,jalan=0;
+const muat=i=>new Promise(ok=>{const g=new Image;g.onload=()=>{G[i]=g;ok()};g.onerror=ok;g.src=`putar/${String(i).padStart(2,'0')}.webp`});
+const gambar=()=>{const p=posisi,sempit=innerWidth<=820,lk=kv.offsetWidth,tk=kv.offsetHeight,a=diam?0:Math.min(1,p/.8),h=a*a*(3-2*a);
+let f=diam?0:((Math.round(p*38)%N)+N)%N;for(let d=0;d<N&&!G[f];d++)f=(f+N-1)%N;
+if(G[f]&&f!==kini){kini=f;cx.clearRect(0,0,860,791);cx.drawImage(G[f],0,0,860,791)}
+const ayun=diam?0:Math.sin(p*1.7),x=sempit?.55+ayun*.24:.735-h*(.235)+(h?ayun*.27*h:0),y=sempit?210+h*(innerHeight*.5-210):400+h*(innerHeight*.5-400);
+kv.style.transform=`translate(${x*innerWidth-lk/2}px,${y-tk/2}px) rotate(${ayun*16}deg)`;kv.style.opacity=1-h*.15};
+const maju=()=>{const t=scrollY/innerHeight,d=t-posisi;posisi=Math.abs(d)<.002?t:posisi+d*.16;gambar();jalan=posisi===t?0:requestAnimationFrame(maju)};
+const pancing=()=>{if(!jalan)jalan=requestAnimationFrame(maju)};
+posisi=scrollY/innerHeight;gambar();addEventListener('resize',pancing);if(!diam)addEventListener('scroll',pancing,{passive:true});
+muat(0).then(async()=>{gambar();if(diam)return;if(document.readyState!=='complete')await new Promise(o=>addEventListener('load',o,{once:true}));
+for(const lompat of navigator.connection?.saveData?[5]:[5,1]){const L=[];for(let i=0;i<N;i+=lompat)if(!G[i])L.push(i);while(L.length)await Promise.all(L.splice(0,6).map(muat));kini=-1;gambar()}});
+
+// Pembiasan di tepi kaca. shortcut: hanya Chromium, browser lain memakai blur biasa dari CSS
+const lensa=(el,id,blur)=>{const w=el.offsetWidth,h=el.offsetHeight,r=Math.min(parseFloat(getComputedStyle(el).borderRadius)||0,h/2,w/2),t=Math.min(26,h/2),c=document.createElement('canvas');c.width=w;c.height=h;
+const x=c.getContext('2d'),d=x.createImageData(w,h);
+for(let j=0;j<h;j++)for(let i=0;i<w;i++){const px=i+.5-w/2,py=j+.5-h/2,qx=Math.abs(px)-w/2+r,qy=Math.abs(py)-h/2+r,ax=Math.max(qx,0),ay=Math.max(qy,0),l=Math.hypot(ax,ay);
+const jarak=r-l-Math.min(Math.max(qx,qy),0),k=Math.max(0,1-jarak/t)**2,nx=l?ax/l:qx>qy?1:0,ny=l?ay/l:qx>qy?0:1,o=(j*w+i)*4;
+d.data[o]=128-Math.sign(px)*nx*k*127;d.data[o+1]=128-Math.sign(py)*ny*k*127;d.data[o+2]=128;d.data[o+3]=255}
+x.putImageData(d,0,0);document.getElementById(id)?.remove();
+$('lensa').insertAdjacentHTML('beforeend',`<filter id="${id}" x="0" y="0" width="${w}" height="${h}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feImage href="${c.toDataURL()}" width="${w}" height="${h}" result="m"/><feGaussianBlur in="SourceGraphic" stdDeviation="${blur}" result="b"/><feDisplacementMap in="b" in2="m" scale="70" xChannelSelector="R" yChannelSelector="G"/></filter>`);
+el.style.backdropFilter=`url(#${id}) saturate(1.5)`};
+if(/Chrome\//.test(navigator.userAgent)&&!matchMedia('(prefers-reduced-transparency:reduce)').matches){const pasang=()=>{lensa(document.querySelector('nav'),'k1',2);lensa(document.querySelector('.isi'),'k2',4)};
+document.fonts.ready.then(pasang);let lebar=innerWidth,tunda;addEventListener('resize',()=>{if(innerWidth!=lebar){lebar=innerWidth;clearTimeout(tunda);tunda=setTimeout(pasang,150)}})}
+
+$('daftar').innerHTML=[
+['Half Day',4,'Cukup sih',['Kamera Full HD','Tayang di satu platform','Nama, logo, dan bingkai acara']],
+['Full Day',8,'Ini josjis',['Kamera Full HD, ada yang bergerak','Tayang di satu platform','Nama, logo, dan bingkai acara']],
+['Premium',12,'Gas pol, bos',['Kamera Full HD atau 4K nirkabel','Tayang di dua platform sekaligus','Nama, logo, dan bingkai acara','Internet dari kami, dengan jaringan cadangan','Gratis rekaman penuh acara']]
+].map(([n,j,t,l],i)=>`<article class="kaca"><h3>${n}</h3><big>${j} jam <small>maksimal</small></big><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ${i==1?'terang':''}" href="#pesan" data-p="Paket ${n}" aria-label="${t}, tanya paket ${n}">${t}</a></article>`).join('');
+$('daftar').onclick=e=>{const p=e.target.dataset.p;if(p)$('k').value=p};
+
+$('f').onsubmit=e=>{e.preventDefault();
+const v=i=>$(i).value.trim(),t=v('t')?new Date(v('t')+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'belum pasti';
+const m=`Halo G-Pro Visual, mau tanya untuk acara.\n\nNama: ${v('n')}\nAcara: ${v('j')}\nTanggal: ${t}\nLokasi: ${v('l')||'belum pasti'}\nKebutuhan: ${v('k')}`+(v('c')?`\nCatatan: ${v('c')}`:'');
+location.href=`https://wa.me/${WA}?text=${encodeURIComponent(m)}`};
+}
+</script>
+</body>
+</html>
